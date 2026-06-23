@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e775a4ea2ce3ca4daaa2831a0194d42, type: 3}
+  m_Name: GoldenNecklace
+  m_EditorClassIdentifier: 
+  itemType: 1
+  icon: {fileID: -245851270, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemName: "\u91D1\u9879\u94FE"
+  dropChance: 0
+  description: 
+  equipmentType: 2
+  itemEffects: []
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  attackDamage: 0
+  attack2Bonus: 0
+  attack3Bonus: 0
+  maxHP: 50
+  armor: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightningDamage: 0
+  healPercent: 0
+  XPPercent: 0
+  craftRequirements:
+  - data: {fileID: 11400000, guid: 4d7a48d656577ea429c1defc5a3fbb0f, type: 2}
+    stackSize: 4
+    isEquipped: 0

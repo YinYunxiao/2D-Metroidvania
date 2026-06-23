@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e775a4ea2ce3ca4daaa2831a0194d42, type: 3}
+  m_Name: HealSword
+  m_EditorClassIdentifier: 
+  itemType: 1
+  icon: {fileID: 1806198009, guid: a9ca9a41598dd2e44b125928045c518f, type: 3}
+  itemName: "\u6CBB\u7597\u5251"
+  dropChance: 0
+  description: 
+  equipmentType: 0
+  itemEffects:
+  - {fileID: 11400000, guid: 645bd45395e27004f8b6285257091aae, type: 2}
+  strength: 0
+  agility: 0
+  intelligence: 0
+  vitality: 0
+  attackDamage: 10
+  attack2Bonus: 0
+  attack3Bonus: 0
+  maxHP: 20
+  armor: 0
+  magicResistance: 0
+  fireDamage: 0
+  iceDamage: 0
+  lightningDamage: 0
+  healPercent: 0.02
+  XPPercent: 0
+  craftRequirements:
+  - data: {fileID: 11400000, guid: 0d6f870497acee44ebb6e5ec660f6c2b, type: 2}
+    stackSize: 1
+    isEquipped: 0
+  - data: {fileID: 11400000, guid: 6af18e30f06067149a3ddaec48eb7f5d, type: 2}
+    stackSize: 1
+    isEquipped: 0

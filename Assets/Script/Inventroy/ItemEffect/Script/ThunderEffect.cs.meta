@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 295465d39d503844080edfb609f6e48d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - thunderPrefab: {fileID: 1772155264426414418, guid: a5fda7c090411aa4bbf84dd478e93858, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
